@@ -1,0 +1,66 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+build/
+pubspec.lock
+
+# Android/IntelliJ related
+*.iml
+.idea/
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS/Xcode related
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/
+ios/RunnerTests/
+ios/Flutter/AppFrameworkInfo.plist
+
+# macOS
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/Runner.xcworkspace/
+macos/Runner.xcodeproj/
+macos/RunnerTests/
+
+# Windows
+windows/runner/Debug/
+windows/runner/Release/
+windows/runner/*.pdb
+windows/flutter/ephemeral/
+
+# Web
+web/generated/
+
+# Exclude APKs, .so, .dill, and other large binaries
+*.apk
+*.so
+*.dill
+*.a
+*.o
+*.obj
+*.bin
+*.exe
+*.dll
+*.zip
+*.tar.gz
+*.tar
+*.7z
+*.rar
+
+# Misc
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
